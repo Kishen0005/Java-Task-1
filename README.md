@@ -14,7 +14,7 @@ It demonstrates **class hierarchies, inheritance, and interfaces**, with **JUnit
 
 ---
 
-## 🛠Technologies
+## Technologies
 - **Java** (OOP concepts: inheritance, interface, encapsulation)
 - **JUnit 5** (unit testing)
 - **GitHub** (version control)
